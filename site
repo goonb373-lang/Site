@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Political Commentators Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+      padding: 1rem;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: linear-gradient(135deg, #1e293b, #334155);
+      border-radius: 1rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(to right, #60a5fa, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.subtitle {
+      font-size: 1.1rem;
+      color: #94a3b8;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      padding: 1rem;
+    }
+    .card {
+      background: #1e293b;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card-header {
+      padding: 1rem;
+      background: #334155;
+      text-align: center;
+    }
+    .card-header h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+    .card-header .platforms {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+    .platform {
+      font-size: 0.8rem;
+      background: #475569;
+      padding: 0.25rem 0.5rem;
+      border-radius: 0.5rem;
+    }
+    .card-body {
+      padding: 1rem;
+    }
+    .embed-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .embed-container iframe,
+    .embed-container blockquote {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: none;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+    }
+    .links a {
+      background: #475569;
+      color: #e2e8f0;
+      text-decoration: none;
+      padding: 0.5rem 0.8rem;
+      border-radius: 0.5rem;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+    .links a:hover {
+      background: #60a5fa;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 2rem; }
+      .container { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Political Commentators Hub</h1>
+    <p class="subtitle">Direct access to top voices across YouTube, X, Substack, Rumble, and more.</p>
+  </header>
+
+  <div class="container">
+
+    <!-- COMMENTATOR 1 -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Tim Pool</h3>
+        <div class="platforms">
+          <span class="platform">YouTube</span>
+          <span class="platform">X</span>
+          <span class="platform">Rumble</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="embed-container">
+          <iframe src="https://www.youtube.com/embed/latest?channel=UCe02lGcO-ahA0kFvd5l1J7w" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="links">
+          <a href="https://youtube.com/@Timcast" target="_blank">YouTube</a>
+          <a href="https://x.com/Timcast" target="_blank">X</a>
+          <a href="https://rumble.com/c/Timcast" target="_blank">Rumble</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMENTATOR 2 -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Breaking Points</h3>
+        <div class="platforms">
+          <span class="platform">YouTube</span>
+          <span class="platform">Spotify</span>
+          <span class="platform">Substack</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="embed-container">
+          <iframe src="https://www.youtube.com/embed/latest?channel=UCZzSRqrrDV2J7JNNs0L5c1g" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="links">
+          <a href="https://youtube.com/@breakingpoints" target="_blank">YouTube</a>
+          <a href="https://open.spotify.com/show/2V6p7R4Iv0i8O8n3j7iP9Y" target="_blank">Spotify</a>
+          <a href="https://breakingpoints.com" target="_blank">Substack</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADD MORE BELOW -->
+
+  </div>
+
+  <footer>
+    <p>Political Commentators Hub © 2025 | Aggregated for informational use | <a href="mailto:remove@yourdomain.com" style="color:#60a5fa;">Request Removal</a></p>
+  </footer>
+
+</body>
+</html>
